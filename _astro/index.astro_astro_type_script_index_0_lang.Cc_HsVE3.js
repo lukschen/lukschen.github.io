@@ -1,0 +1,1 @@
+import{t as e}from"./gravura.BB-mCXJo.js";for(let t of document.querySelectorAll(`[data-especie]`))e(t,t.dataset.especie);
