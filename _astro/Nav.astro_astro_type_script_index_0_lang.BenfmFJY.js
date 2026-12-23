@@ -1,1 +1,0 @@
-import{i as e}from"./guilloche._aKMjNl0.js";var t=document.querySelector(`.nav a[aria-current="page"]`);if(t){let n=document.createElementNS(`http://www.w3.org/2000/svg`,`svg`);n.setAttribute(`aria-hidden`,`true`),t.append(n),document.fonts.ready.then(()=>e(n,t.offsetWidth,8,{amp:1.8,dur:700}))}

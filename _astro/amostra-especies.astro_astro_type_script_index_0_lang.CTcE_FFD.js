@@ -1,1 +1,0 @@
-import{n as e}from"./gravura.CgssPMv6.js";import{o as t}from"./guilloche._aKMjNl0.js";for(let t of document.querySelectorAll(`[data-especie]`))e(t,t.dataset.especie);t(document.getElementById(`especies`));
