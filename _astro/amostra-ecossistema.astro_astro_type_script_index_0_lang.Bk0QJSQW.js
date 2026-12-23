@@ -1,0 +1,1 @@
+import{n as e}from"./gravura.CgssPMv6.js";import{t}from"./cenario.CX4oi1Rw.js";import{a as n}from"./guilloche._aKMjNl0.js";for(let e of document.querySelectorAll(`[data-cenario]`))t(e,e.dataset.cenario,e.dataset.papel);for(let t of document.querySelectorAll(`[data-especie]`))e(t,t.dataset.especie,{papel:t.dataset.papel,moldura:!1});n();
