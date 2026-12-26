@@ -1,1 +1,0 @@
-import{a as e,t}from"./quimica.C7W8fgf8.js";import{n,u as r}from"./traco.FUbF2WoD.js";function i(r,i){let a=(r,a)=>n({W:120,H:120,x:60,y:60,r:a,cor:e[t[r].g].cor,dados:i(r).map(e=>Math.abs(e??0)),copias:6,amp:a*.05}),o=a(r.a,44),s=a(r.b,24);return{...o,N:360,fios:[...o.fios,...s.fios]}}var a=(e,t,n,a)=>r(e,i(t,n),{dur:1200,...a});export{i as n,a as t};
